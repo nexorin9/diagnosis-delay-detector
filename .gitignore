@@ -1,0 +1,24 @@
+# Environment and sensitive files
+.env
+venv/
+.venv/
+node_modules/
+target/
+dist/
+build/
+coverage/
+.next/
+data/
+logs/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+score.json
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.temp
+*.db
+.DS_Store

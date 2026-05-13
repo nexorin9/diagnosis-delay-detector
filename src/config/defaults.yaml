@@ -1,0 +1,26 @@
+# DiagnosisDelay Detector 默认配置
+
+# 数据库设置
+db_path: data/diagnosis_delay.db
+
+# 延迟检测阈值（天）
+default_threshold: 3
+mild_threshold: 3
+moderate_threshold: 7
+
+# 科室特定阈值（可按科室覆盖默认阈值）
+department_thresholds: {}
+
+# 医生特定阈值（可按医生覆盖默认阈值）
+doctor_thresholds: {}
+
+# 输出设置
+output_dir: data
+report_template: templates/report.html
+
+# 日志设置
+log_level: INFO
+log_dir: logs
+
+# 导入设置
+default_encoding: utf-8-sig
